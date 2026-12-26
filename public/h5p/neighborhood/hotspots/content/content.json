@@ -1,0 +1,15 @@
+{
+  "image": {"path": "images/n-distance.jpeg", "mime": "image/jpeg", "width": 1024, "height": 1024},
+  "backgroundImageAltText": "Fixed-distance neighborhoods around selected locations.",
+  "globalIconType": "numbers",
+  "globalIcon": "info",
+  "globalColor": "#003a5f",
+  "hotspots": [
+    {"position": {"x": 20, "y": 20}, "hotspotIconType": "default", "header": "Distance threshold", "content": [{"library": "H5P.Text 1.1", "params": {"text": "<p>A distance-based rule identifies neighbors within a chosen distance of a focal location.</p>"}, "metadata": {"title": "Distance threshold", "license": "U"}}]},
+    {"position": {"x": 78, "y": 25}, "hotspotIconType": "default", "header": "Number of neighbors", "content": [{"library": "H5P.Text 1.1", "params": {"text": "<p>The number of neighbors can vary with the density of nearby locations.</p>"}, "metadata": {"title": "Number of neighbors", "license": "U"}}]},
+    {"position": {"x": 50, "y": 75}, "hotspotIconType": "default", "header": "Compare with k-nearest", "content": [{"library": "H5P.Text 1.1", "params": {"text": "<p>In k-nearest neighbors, each location selects a fixed number of nearest locations instead.</p>"}, "metadata": {"title": "Compare with k-nearest", "license": "U"}}]}
+  ],
+  "untitledHotspotLabel": "Untitled hotspot",
+  "closeButtonLabel": "Close",
+  "containsAudioVideoLabel": "Contains audio or video"
+}

@@ -1,0 +1,19 @@
+.grid-item-content:has(> .grid-slide-flip-card) {
+  width: 100%;
+  height: 100%;
+}
+
+.grid-item-content .grid-slide-flip-card {
+  border-radius: 2.31cqw;
+}
+
+.grid-item-content .grid-slide-flip-card.grid-slide-text-card {
+  padding: 2.5cqw;
+}
+
+.grid-item-content .grid-slide-flip-card .flip-card-text-description {
+  width: 100%;
+  font-size: 2.31cqw;
+  line-height: 1.25;
+  text-align: center;
+}

@@ -1,0 +1,17 @@
+{
+  "imageSlides": [
+    {
+      "library": "H5P.ImageSlide 1.1",
+      "params": {"image": {"library": "H5P.Image 1.1", "params": {"file": {"path": "images/n-distance.jpeg", "mime": "image/jpeg", "width": 1024, "height": 1024}, "alt": "Fixed-distance neighborhoods around selected locations.", "decorative": false}, "metadata": {"title": "Distance neighborhoods", "license": "U"}}},
+      "metadata": {"title": "Distance neighborhoods", "license": "U"}
+    },
+    {
+      "library": "H5P.ImageSlide 1.1",
+      "params": {"image": {"library": "H5P.Image 1.1", "params": {"file": {"path": "images/n-kNearest.jpeg", "mime": "image/jpeg", "width": 1024, "height": 1024}, "alt": "Locations linked to their five nearest neighbors.", "decorative": false}, "metadata": {"title": "k-nearest neighbors", "license": "U"}}},
+      "metadata": {"title": "k-nearest neighbors", "license": "U"}
+    }
+  ],
+  "aspectRatioMode": "auto",
+  "aspectRatio": {"aspectWidth": 1, "aspectHeight": 1},
+  "a11y": {"nextSlide": "Next image", "prevSlide": "Previous image", "gotoSlide": "Go to image %slide"}
+}

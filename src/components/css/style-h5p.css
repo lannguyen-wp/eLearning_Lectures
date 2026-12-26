@@ -1,0 +1,210 @@
+.grid-item-content:has(> .h5p-trial) {
+  width: 100%;
+  height: 100%;
+}
+
+.grid-item-content:has(> .h5p-neighborhood) {
+  width: 100%;
+  height: 100%;
+}
+
+.h5p-neighborhood {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.h5p-neighborhood-player {
+  width: 100%;
+  min-height: 0;
+  overflow: auto;
+  flex: 1;
+  container-type: size;
+}
+
+.h5p-neighborhood-player--slider > div {
+  /* Leave room for the responsive controls below the square image. */
+  max-width: min(100%, max(0px, 100cqh - 37px, min(100cqh - 25px, 91.2cqh - 9.12px)));
+  margin-inline: auto;
+}
+
+.h5p-neighborhood-slider .h5p-image-slider-slides-holder {
+  margin-bottom: clamp(25px, 9.66vw + 10px, 37px);
+}
+
+.h5p-neighborhood-slider .h5p-image-slider-button-text {
+  font-size: 1em;
+}
+
+.h5p-neighborhood-slider .h5p-image-slider-progress {
+  display: flex;
+  justify-content: center;
+  gap: 0.4em;
+  padding: 0.5em 0;
+  line-height: 1.2;
+}
+
+.h5p-neighborhood-slider .h5p-image-slider-progress-element {
+  width: auto;
+  height: auto;
+  min-width: 0;
+  margin: 0;
+  background: none;
+}
+
+.h5p-neighborhood-slider .h5p-image-slider-progress-button {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.4em;
+  background: #fff;
+  padding: 0.45em 0.9em;
+  color: #334155;
+  font-size: clamp(6px, 4.6vw, 0.8em);
+  font-weight: 600;
+}
+
+.h5p-neighborhood-slider .h5p-image-slider-progress-button[aria-current="true"] {
+  border-color: #003a5f;
+  background: #003a5f;
+  color: #fff;
+}
+
+.h5p-neighborhood-slider .h5p-image-slider-progress-button:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.h5p-trial {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+}
+
+.h5p-trial > div,
+.h5p-trial > div > div,
+.h5p-trial .h5p-iframe-wrapper,
+.h5p-trial iframe {
+  height: 100% !important;
+}
+
+html.h5p-hover-enabled,
+.h5p-hover-enabled body,
+.h5p-hover-enabled .h5p-content,
+.h5p-hover-enabled .h5p-dialogcards,
+.h5p-hover-enabled .h5p-dialogcards > div,
+.h5p-hover-enabled .h5p-dialogcards-cardwrap-set,
+.h5p-hover-enabled .h5p-dialogcards-cardwrap,
+.h5p-hover-enabled .h5p-dialogcards-cardholder,
+.h5p-hover-enabled .h5p-dialogcards-card-content {
+  height: 100% !important;
+}
+
+.h5p-dialogcards .h5p-dialogcards-cardwrap {
+  top: 0;
+  padding: 0;
+}
+
+.h5p-dialogcards .h5p-dialogcards-card-content {
+  position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
+  border: 1px solid #003a5f;
+  border-radius: 0.75em;
+  background: #d3ecfb;
+  padding: 0;
+  box-shadow: none;
+}
+
+.h5p-dialogcards .h5p-dialogcards-image-wrapper {
+  height: 100% !important;
+  overflow: hidden;
+}
+
+.h5p-dialogcards .h5p-dialogcards-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.h5p-dialogcards .h5p-dialogcards-card-content.h5p-dialogcards-turned .h5p-dialogcards-image-wrapper {
+  display: none;
+}
+
+.h5p-dialogcards .h5p-dialogcards-card-content.h5p-dialogcards-turned {
+  padding: 0.5em;
+}
+
+.h5p-dialogcards .h5p-dialogcards-card-text-wrapper,
+.h5p-dialogcards.h5p-text-scaling .h5p-dialogcards-card-text-wrapper {
+  position: absolute;
+  inset: 0;
+  min-height: 0;
+  height: 100%;
+}
+
+.h5p-dialogcards .h5p-dialogcards-card-text {
+  height: auto;
+  margin: 0;
+}
+
+.h5p-dialogcards .h5p-dialogcards-card-content.h5p-dialogcards-turned .h5p-dialogcards-card-text-inner {
+  height: 100%;
+}
+
+.h5p-dialogcards .h5p-dialogcards-card-content.h5p-dialogcards-turned .h5p-dialogcards-card-text-inner-content {
+  max-height: calc(100% - 4.5em);
+  overflow-y: auto;
+  padding-inline: 6.67vw;
+}
+
+.h5p-dialogcards .h5p-dialogcards-card-content.h5p-dialogcards-turned .h5p-dialogcards-card-text {
+  display: block;
+  width: 100%;
+  color: #003a5f;
+  font-family: Aptos, Calibri, Arial, sans-serif;
+  font-size: 6.16vw;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.h5p-dialogcards .h5p-dialogcards-card-content.h5p-dialogcards-turned .h5p-dialogcards-card-text-area {
+  font-size: 1em !important;
+}
+
+.h5p-dialogcards .h5p-dialogcards-card-footer {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.h5p-dialogcards .h5p-dialogcards-card-content:not(.h5p-dialogcards-turned) .h5p-dialogcards-card-text-inner {
+  display: none;
+}
+
+.h5p-dialogcards .h5p-dialogcards-footer {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .h5p-hover-enabled .h5p-dialogcards .h5p-dialogcards-turn {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .h5p-hover-enabled .h5p-dialogcards .h5p-dialogcards-turn:focus-visible {
+    opacity: 1;
+  }
+}
+
+@media (any-pointer: coarse) {
+  .h5p-hover-enabled .h5p-dialogcards .h5p-dialogcards-turn {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}

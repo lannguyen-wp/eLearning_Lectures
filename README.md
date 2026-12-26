@@ -68,18 +68,18 @@ overlay aligned to the slide's full grid area (default: 24 columns × 50 rows);
 enter counts from 1 to 100 and use **Hide grid** or **Hide item borders** to
 toggle the overlays. Position labels appear about every 3 columns and 5 rows.
 These guides affect the preview only and do not change MDX layout values.
-Grid-slide typography, spacing, callouts, and flip-card text scale with the
+Grid-slide typography, spacing, and callouts scale with the
 canvas width so the slide keeps the same proportions at different display sizes.
 Slide IDs are prefixed with the lecture ID and
 `outlineTitle` appears only in the lecture outline. A `GridSlide` may have no
 `GridItem`s yet, allowing its outline entry and canvas placeholder to be added
 before its content. `SectionTitle` blocks add outline sections but do not
 become slides. Supported content widgets include `Callout`, `ContentPanel`,
-`ContentSwitcher`, `FeaturePanel`, and `FlipCard`.
+`ContentSwitcher`, `FeaturePanel`, and `H5PCard`.
 Reusable MDX components live in `src/engine/lectureMdxComponents.tsx`;
 lecture-specific components and styles live beside their lecture's MDX files.
 Components are registered in `lectureParser.ts` and import their styles; shared
-styles remain in the course theme.
+styles remain in `src/components/css`.
 `ContentPanel` provides a titled container for Markdown, images, or other
 content. Place it inside a `GridItem` to control its position and minimum size:
 
@@ -105,9 +105,6 @@ features or other content. Place it directly inside a `GridItem`:
 </GridItem>
 ```
 
-Place each `FlipCard` in a `GridItem` to position and size it independently.
-Its `front` and `back` values can each be text or an image filename from
-`public/courses/geog4553/lec03/images/`; asterisks around text mark emphasis.
 `ContentSwitcher` displays one labeled image or text option at a time, with
 buttons below the content. The first option is selected initially. Set its
 `label` for the button group and optionally provide an `instruction`:
@@ -126,6 +123,42 @@ buttons below the content. The first option is selected initially. Set its
 Image `src` values are URLs; lecture MDX can import `getLectureMediaUrl` from
 `src/config/assets.ts` to respect the configured asset base URL, as slide 3 does.
 Inline and display math are supported.
+
+Slide 2 includes experimental, locally served H5P Dialog Cards. Author each
+card directly in MDX, using a local image filename, its alternative text, and
+Markdown for the back:
+
+```mdx
+<H5PCard
+  front="coin-flip.png"
+  frontAlt="Coin flip card with heads and tails"
+  back="**Independent Observations**: One coin flip does not affect the next."
+/>
+```
+
+These three attributes must be literal strings. Images come from
+`public/courses/geog4553/lec03/images/`; PNG, JPEG, GIF, and WebP files are
+supported. The engine generates the H5P content from MDX during development
+and builds. The bundled H5P libraries and their license notices are needed for
+playback. `src/components/css/style-h5p.css` contains the H5P styling.
+Card-level progress is not saved. This is a playback trial, not an H5P editor.
+On a mouse, hover over a card to turn it; the Turn button remains available
+when focused with the keyboard and on touch devices.
+
+The original React `FlipCard` is preserved in
+`src/engine/lectureMdxComponents_legacy.tsx` with its styles in
+`src/components/css/style-legacy.css`. It is not registered for lecture MDX;
+to reuse it, import and add it to `lectureMdxComponents` in
+`src/engine/lectureMdxComponents.tsx`. Its image filenames resolve under
+`public/courses/geog4553/lec03/images/`.
+
+Slides 3 and 7 use `<H5PNeighborhood />` to display an Image Slider. Its content is
+authored in `public/h5p/neighborhood/slider/content/content.json`, rather than
+in MDX. The labeled Distance and k-Nearest Neighbors buttons navigate the two
+images. Local image copies allow playback under an app base path. The earlier
+Image Hotspots and Drag and Drop examples remain in `public/h5p/neighborhood`
+but are not displayed. Runtime libraries and upstream license notices are in
+`public/h5p/libraries`.
 
 For a lecture with no slide information, leave `lecture.mdx` or a numbered part
 empty. The outline and canvas stay blank, navigation buttons remain visible but

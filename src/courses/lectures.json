@@ -3,7 +3,7 @@
     {
       "id": "geog4553",
       "title": "GEOG4453 - Advanced Spatial Analysis and GIS",
-      "themeFile": "theme.css",
+      "themeFile": "src/components/css/style.css",
       "lectures": [
         {
           "id": "lec01-basic-spatial-operations",

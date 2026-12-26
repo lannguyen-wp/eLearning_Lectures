@@ -1,0 +1,24 @@
+{
+  "scoreShow": "Check",
+  "tryAgain": "Retry",
+  "question": {
+    "settings": {"size": {"width": 800, "height": 400}},
+    "task": {
+      "elements": [
+        {"type": {"library": "H5P.AdvancedText 1.1", "params": {"text": "<p>Rook</p>"}, "metadata": {"title": "Rook", "license": "U"}}, "x": 5, "y": 9, "width": 12.5, "height": 3, "dropZones": ["0", "1", "2"], "backgroundOpacity": 100, "multiple": false},
+        {"type": {"library": "H5P.AdvancedText 1.1", "params": {"text": "<p>Queen</p>"}, "metadata": {"title": "Queen", "license": "U"}}, "x": 5, "y": 38, "width": 12.5, "height": 3, "dropZones": ["0", "1", "2"], "backgroundOpacity": 100, "multiple": false},
+        {"type": {"library": "H5P.AdvancedText 1.1", "params": {"text": "<p>k-nearest</p>"}, "metadata": {"title": "k-nearest", "license": "U"}}, "x": 5, "y": 67, "width": 12.5, "height": 3, "dropZones": ["0", "1", "2"], "backgroundOpacity": 100, "multiple": false}
+      ],
+      "dropZones": [
+        {"x": 40, "y": 3, "width": 27.5, "height": 6.25, "correctElements": ["0"], "showLabel": true, "backgroundOpacity": 20, "label": "Shares a border", "single": true, "autoAlign": true, "tipsAndFeedback": {"tip": "", "feedbackOnCorrect": "", "feedbackOnIncorrect": ""}},
+        {"x": 40, "y": 34, "width": 27.5, "height": 6.25, "correctElements": ["1"], "showLabel": true, "backgroundOpacity": 20, "label": "Shares a border or a point", "single": true, "autoAlign": true, "tipsAndFeedback": {"tip": "", "feedbackOnCorrect": "", "feedbackOnIncorrect": ""}},
+        {"x": 40, "y": 65, "width": 27.5, "height": 6.25, "correctElements": ["2"], "showLabel": true, "backgroundOpacity": 20, "label": "A fixed number of closest locations", "single": true, "autoAlign": true, "tipsAndFeedback": {"tip": "", "feedbackOnCorrect": "", "feedbackOnIncorrect": ""}}
+      ]
+    }
+  },
+  "behaviour": {"enableRetry": true, "singlePoint": false, "enableScoreExplanation": true, "applyPenalties": false, "dropZoneHighlighting": "dragging", "autoAlignSpacing": 2, "enableFullScreen": true, "showScorePoints": true, "enableCheckButton": true, "showTitle": false},
+  "scoreExplanation": "Each correctly placed rule earns one point.",
+  "localize": {"fullscreen": "Fullscreen", "exitFullscreen": "Exit fullscreen"},
+  "overallFeedback": [{"from": 0, "to": 100, "feedback": "You got @score of @total points."}],
+  "grabbablePrefix": "Grabbable {num} of {total}.", "grabbableSuffix": "Placed in dropzone {num}.", "dropzonePrefix": "Dropzone {num} of {total}.", "noDropzone": "No dropzone.", "tipLabel": "Show tip.", "tipAvailable": "Tip available", "correctAnswer": "Correct answer", "wrongAnswer": "Wrong answer", "feedbackHeader": "Feedback", "scoreBarLabel": "You got :num out of :total points", "scoreExplanationButtonLabel": "Show score explanation", "submit": "Check", "a11yCheck": "Check the answers.", "a11yRetry": "Retry the task."
+}

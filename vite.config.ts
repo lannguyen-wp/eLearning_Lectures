@@ -7,6 +7,7 @@ import remarkGfm from "remark-gfm";
 import remarkMath from "remark-math";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
+import { h5pContentPlugin } from "./src/engine/h5pContentPlugin";
 
 const userDataPath = fileURLToPath(
   new URL("./src/courses/users.json", import.meta.url)
@@ -194,6 +195,7 @@ async function readRequestBody(
 export default defineConfig({
   plugins: [
     userProgressApi(),
+    h5pContentPlugin(),
     mdx({
       remarkPlugins: [remarkGfm, remarkMath],
       rehypePlugins: [rehypeKatex],

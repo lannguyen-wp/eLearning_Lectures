@@ -20,14 +20,14 @@ import { getLectureMediaUrl } from "../../../config/assets";
     </Callout>
   </GridItem>
   <GridItem column={15} row={5} columnSpan={9} rowSpan={20}>
-    <FlipCard
+    <H5PCard
       front="coin-flip.png"
       frontAlt="Coin flip card with heads and tails"
       back="**Independent Observations**: One coin flip does not affect the next."
     />
   </GridItem>
   <GridItem column={15} row={27} columnSpan={9} rowSpan={20}>
-    <FlipCard
+    <H5PCard
       front="real-estate.png"
       frontAlt="Two neighboring homes for sale"
       back="**Spatial Autocorrelation**: Nearby homes often share Neighborhood traits."
@@ -49,31 +49,14 @@ import { getLectureMediaUrl } from "../../../config/assets";
   <GridItem column={14} row={10} columnSpan={10} rowSpan={3}>
     □&ensp; Neighbor based on **_k-nearest neighbors_**
   </GridItem>
-  <GridItem column={3} row={17} columnSpan={9} rowSpan={29}>
+  <GridItem column={4} row={17} columnSpan={8} rowSpan={29} className="spatial-neighborhood-panel">
     <FeaturePanel>
       <ContiguityGrid />
     </FeaturePanel>
   </GridItem>
-  <GridItem column={14} row={17} columnSpan={9} rowSpan={29}>
+  <GridItem column={15} row={17} columnSpan={8} rowSpan={29} className="spatial-neighborhood-panel">
     <FeaturePanel>
-      <ContentSwitcher
-        label="Neighbor method"
-        instruction="Select a method to see its neighbors."
-        options={[
-          {
-            label: "Distance",
-            type: "image",
-            src: getLectureMediaUrl("geog4553", "lec03", "images", "n-distance.jpeg"),
-            alt: "Fixed-distance neighborhoods around selected locations."
-          },
-          {
-            label: "k-Nearest Neighbors",
-            type: "image",
-            src: getLectureMediaUrl("geog4553", "lec03", "images", "n-kNearest.jpeg"),
-            alt: "Locations linked to their five nearest neighbors."
-          }
-        ]}
-      />
+      <H5PNeighborhood />
     </FeaturePanel>
   </GridItem>
 </GridSlide>

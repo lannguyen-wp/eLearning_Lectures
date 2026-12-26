@@ -50,7 +50,7 @@ export function ContiguityGrid() {
           })}
         </div>
       </div>
-      <div className="slide-option-toolbar" role="group" aria-label="Contiguity rule">
+      <div className="slide-option-toolbar contiguity-rule-toolbar" role="group" aria-label="Contiguity rule">
         <button
           type="button"
           aria-pressed={rule === "rook"}
