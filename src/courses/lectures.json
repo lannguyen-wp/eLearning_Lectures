@@ -1,0 +1,27 @@
+{
+  "courses": [
+    {
+      "id": "geog4553",
+      "title": "GEOG4453 - Advanced Spatial Analysis and GIS",
+      "themeFile": "theme.css",
+      "lectures": [
+        {
+          "id": "lec01-basic-spatial-operations",
+          "title": "Lecture 1: Basic Spatial Operations"
+        },
+        {
+          "id": "lec02-location-connectivity",
+          "title": "Lecture 2: Location and Connectivity"
+        },
+        {
+          "id": "lec03-spatial-stats-p1",
+          "title": "Lecture 3: Spatial Statistics Part 1"
+        },
+        {
+          "id": "lec04-spatial-stats-p2",
+          "title": "Lecture 4: Spatial Statistics Part 2"
+        }
+      ]
+    }
+  ]
+}

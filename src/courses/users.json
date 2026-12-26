@@ -1,0 +1,59 @@
+{
+  "courseId": "geog4553",
+  "users": [
+    {
+      "email": "demo.student001@mtroyal.ca",
+      "password": "R8kP4v2M",
+      "role": "student",
+      "progress": [
+        {
+          "lectureId": "lec01-basic-spatial-operations",
+          "status": "completed",
+          "currentSlide": 1
+        },
+        {
+          "lectureId": "lec02-location-connectivity",
+          "status": "completed",
+          "currentSlide": 1
+        },
+        {
+          "lectureId": "lec03-spatial-stats-p1",
+          "status": "in-progress",
+          "currentSlide": 26
+        },
+        {
+          "lectureId": "lec04-spatial-stats-p2",
+          "status": "locked",
+          "currentSlide": 0
+        }
+      ]
+    },
+    {
+      "email": "demo.dev@mtroyal.ca",
+      "password": "R8kP4v2M",
+      "role": "developer",
+      "progress": [
+        {
+          "lectureId": "lec01-basic-spatial-operations",
+          "status": "completed",
+          "currentSlide": 1
+        },
+        {
+          "lectureId": "lec02-location-connectivity",
+          "status": "completed",
+          "currentSlide": 1
+        },
+        {
+          "lectureId": "lec03-spatial-stats-p1",
+          "status": "in-progress",
+          "currentSlide": 26
+        },
+        {
+          "lectureId": "lec04-spatial-stats-p2",
+          "status": "locked",
+          "currentSlide": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{/* Introduction */}
+<SectionTitle module="0" title="Introduction" />
+
+{/* W1: Today's Lecture */}
+<GridSlide id="w01" outlineTitle="Today's Lecture" columns={24} rows={50}
+>
+  <GridItem column={4} row={6} columnSpan={18} rowSpan={40}>
+    □&ensp; **Spatial Stats Foundation:** formalizes location and neighbor relationships
+    - *Neighborhoods:* Contiguity, Distance, k-Nearest Neighbors
+    - *Weight Matrices:* Binary / Inverse Distance & Row Standardization
+
+    □&ensp; **Spatial Autocorrelation:** measures similarity among neighboring locations
+    - *Global:* Joint Counts Stats, Moran's $I$, Geary's $C$
+    - *Local:* LISA (Local Indicator of Spatial Autocorrelation)
+
+    □&ensp; **Hotspot Analysis:** identifies clustering of extreme values
+    - *Global:* General $G$
+    - *Local:* Getis-Ord $G_i^*$
+
+    □&ensp; **Point Pattern Analysis:** analyzes spatial arrangement of discrete points
+    - *First-order:* Quadrat Analysis, Kernel Density Estimation
+    - *Second-order:* Average Nearest Neighborhood, Ripley's $K$ Function
+  </GridItem>
+</GridSlide>

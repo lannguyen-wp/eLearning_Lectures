@@ -1,0 +1,126 @@
+import { getLectureMediaUrl } from "../../../config/assets";
+
+<SectionTitle module="1" title="Module 1 - Spatial Stats Foundation" />
+
+<GridSlide id="w02" outlineTitle="Why Spatial Statistics Matters" columns={24} rows={50}
+>
+  <GridItem column={2} row={6} columnSpan={12} rowSpan={6}>
+    □&ensp; **Classical Statistics** typically assumes observations to be **independent** from each other.
+  </GridItem>
+  <GridItem column={2} row={13} columnSpan={12} rowSpan={15}
+  >
+    □&ensp; **Spatial Statistics** accounts for **spatial autocorrelation** — how similar or dissimilar objects are in comparison with **neighbors**.
+
+    - *Positive:* similar neighbors.
+    - *Negative:* contrasting neighbors.
+  </GridItem>
+  <GridItem column={2} row={33} columnSpan={12} rowSpan={12}>
+    <Callout title="Tobler's First Law of Geography (1970)">
+      *"Everything is related to everything else, but **near things are more related than distant things.**"*
+    </Callout>
+  </GridItem>
+  <GridItem column={15} row={5} columnSpan={9} rowSpan={20}>
+    <FlipCard
+      front="coin-flip.png"
+      frontAlt="Coin flip card with heads and tails"
+      back="**Independent Observations**: One coin flip does not affect the next."
+    />
+  </GridItem>
+  <GridItem column={15} row={27} columnSpan={9} rowSpan={20}>
+    <FlipCard
+      front="real-estate.png"
+      frontAlt="Two neighboring homes for sale"
+      back="**Spatial Autocorrelation**: Nearby homes often share Neighborhood traits."
+    />
+  </GridItem>
+</GridSlide>
+
+<GridSlide id="w03" outlineTitle="Spatial Neighborhood" columns={24} rows={50}
+>
+  <GridItem column={3} row={6} columnSpan={10} rowSpan={10}
+  >
+    □&ensp; Neighbors based on **_contiguity_**
+    - **_Rook_**: sharing a border
+    - **_Queen_**: sharing a border or a point
+  </GridItem>
+  <GridItem column={14} row={6} columnSpan={10} rowSpan={3}>
+    □&ensp; Neighbors based on **_distance_**
+  </GridItem>
+  <GridItem column={14} row={10} columnSpan={10} rowSpan={3}>
+    □&ensp; Neighbor based on **_k-nearest neighbors_**
+  </GridItem>
+  <GridItem column={3} row={17} columnSpan={9} rowSpan={29}>
+    <FeaturePanel>
+      <ContiguityGrid />
+    </FeaturePanel>
+  </GridItem>
+  <GridItem column={14} row={17} columnSpan={9} rowSpan={29}>
+    <FeaturePanel>
+      <ContentSwitcher
+        label="Neighbor method"
+        instruction="Select a method to see its neighbors."
+        options={[
+          {
+            label: "Distance",
+            type: "image",
+            src: getLectureMediaUrl("geog4553", "lec03", "images", "n-distance.jpeg"),
+            alt: "Fixed-distance neighborhoods around selected locations."
+          },
+          {
+            label: "k-Nearest Neighbors",
+            type: "image",
+            src: getLectureMediaUrl("geog4553", "lec03", "images", "n-kNearest.jpeg"),
+            alt: "Locations linked to their five nearest neighbors."
+          }
+        ]}
+      />
+    </FeaturePanel>
+  </GridItem>
+</GridSlide>
+
+<GridSlide id="w04" outlineTitle="Contiguity Weight Matrix" columns={24} rows={50}>
+  <GridItem column={2} row={9} columnSpan={8} rowSpan={31} className="matrix-image-item">
+    <img
+      src={getLectureMediaUrl("geog4553", "lec03", "gifs", "contiguity-example.gif")}
+      alt="Animated example of spatial contiguity."
+    />
+  </GridItem>
+
+  <GridItem column={10} row={6} columnSpan={14} rowSpan={39} className="matrix-image-item">
+    <img
+      src={getLectureMediaUrl("geog4553", "lec03", "images", "contiguity-w.png")}
+      alt="Queen and rook contiguity weight matrices and an example of row standardization."
+    />
+  </GridItem>
+</GridSlide>
+
+<GridSlide id="w05" outlineTitle="Inversed Distance Weight Matrix" columns={24} rows={50}>
+  <GridItem column={1} row={10} columnSpan={24} rowSpan={32} className="matrix-image-item">
+    <img
+      src={getLectureMediaUrl("geog4553", "lec03", "images", "distance-w.png")}
+      alt="Distances between points converted into spatial weights and a row-standardized weight matrix."
+    />
+  </GridItem>
+</GridSlide>
+<GridSlide id="w06" outlineTitle="Topics in Spatial Statistics Analysis" columns={24} rows={50}>
+  <GridItem column={3} row={11} columnSpan={9} rowSpan={31}>
+    <ContentPanel title="Group 1: Patterns, Clusters &amp; Hotspots">
+
+- **Spatial Autocorrelation:** Measures how strongly values correlate across space.
+- **Point Pattern Analysis:** Examines the spatial distribution of individual points.
+- **Hotspot Detection:** Pinpoints clusters of significantly high or low values.
+- **(Spatially) Clustering:** Groups features by proximity and/or attribute similarity.
+
+</ContentPanel>
+  </GridItem>
+
+  <GridItem column={14} row={11} columnSpan={9} rowSpan={31}>
+    <ContentPanel title="Group 2: Modeling &amp; Estimation">
+
+- **GWR:** Models how variable relationships shift across locations.
+- **Spatial Regression:** Models linear relationships while accounting for spatial dependence.
+- **Spatial Interpolation:** Estimates values at unsampled sites from nearby observations.
+
+</ContentPanel>
+  </GridItem>
+</GridSlide>
